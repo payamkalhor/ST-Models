@@ -19,7 +19,7 @@ strings and combined with precomputed molecular features.
 | `RF.py` | Random forest regression (scikit-learn), with randomised hyperparameter search. |
 | `GP.py` | Gaussian process regression (scikit-learn). |
 | `SVR.py` | Support vector regression (scikit-learn), with randomised hyperparameter search. |
-| `DNN.py` | Single-task deep neural network (TensorFlow/Keras). Its hyperparameters were taken from selected models of the multitask [MT-DNN](https://github.com/payamkalhor/MT-DNN) optimisation. |
+| `DNN.py` | Single-task deep neural network (TensorFlow/Keras). Its hyperparameters were taken from selected models of the multitask MT-DNN optimisation (see Table S3 of the Supporting Information of the preprint) |
 
 ## Requirements
 
