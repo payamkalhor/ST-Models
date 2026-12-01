@@ -42,6 +42,11 @@ Rows in the three files correspond to the same molecules in the same order. The 
 stored in this repository; they are the same input files as in
 [MT-DNN](https://github.com/payamkalhor/MT-DNN), but in single-task form. 
 
+The data (16 of the 19 tasks; the three Reaxys-derived datasets cannot be redistributed) are
+available on Zenodo: https://doi.org/10.5281/zenodo.<DOI>. The files there are named
+`smiles_public.csv`, `solubilities_public.csv` and `Normalized_features_public.csv`; rename them to
+`smiles.csv`, `solubilities.csv` and `Normalized_features.csv` to run the code.
+
 ## Usage
 
 Place the three input files in the working directory and run a script, for example:
