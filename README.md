@@ -12,7 +12,7 @@ Preprint: https://doi.org/10.26434/chemrxiv.15012822/v1
 
 The scripts train one model per prediction task and are used as single-task baselines for the
 multitask models of the study. Molecules are represented by Morgan fingerprints computed from SMILES
-strings and combined with precomputed molecular features.bbb
+strings and combined with precomputed molecular features.
 
 | File | Description |
 |---|---|
